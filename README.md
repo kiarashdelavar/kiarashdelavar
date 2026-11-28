@@ -3,13 +3,6 @@
 
 I'm a Software Engineering student at **Saxion** and a backend developer in the Netherlands. I enjoy building useful apps, APIs, and cloud services. I plan to graduate in **July 2028**.
 
-<div align="center">
-  <i>"There are no such things as limits to growth, because there are no limits on the human capacity for intelligence, imagination, and wonder."</i>
-  <br>
-  <b>— Ronald Reagan</b>
-</div>
-
----
 
 [Portfolio](https://www.kiarashdelavar.com/) · [LinkedIn](https://www.linkedin.com/in/kiarash-delavar/) · [Email](mailto:kiarash.delavar@gmail.com) · [LeetCode](https://leetcode.com/u/KiarashDelavar/)
 
