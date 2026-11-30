@@ -38,12 +38,4 @@ I'm open to **part-time opportunities and internships starting February 2027**.
 
 [Portfolio](https://www.kiarashdelavar.com/) · [LinkedIn](https://www.linkedin.com/in/kiarash-delavar/) · [Email](mailto:kiarash.delavar@gmail.com)
 
----
 
-<div align="center">
-  <i>“There are no such things as limits to growth,
-  because there are no limits on the human capacity
-  for intelligence, imagination, and wonder.”</i>
-  <br><br>
-  <b> - Ronald Reagan</b>
-</div>
