@@ -8,7 +8,7 @@ I'm a Software Engineering student at **Saxion** and a backend developer in the 
 
 ## What I'm working on
 
-- **Print.com – Digital Proof:** I build backend APIs to help customers check and approve print files. `TypeScript` `Node.js` `AWS`
+- **Print.com - Digital Proof:** I build backend APIs to help customers check and approve print files. `TypeScript` `Node.js` `AWS`
 
 - **Track Cycling Start Analysis:** I build a desktop app that uses videos to track cyclists and analyse their movement and speed. `Python` `OpenCV` `PySide6`
 
